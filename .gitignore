@@ -1,0 +1,36 @@
+# Environment Variables
+.env
+.env.local
+.env.production
+
+# Python Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.db*
+*.sqlite
+*.sqlite3
+
+# Node Modules
+node_modules/
+
+# Log Files
+*.log
+
+# IDE Files
+.vscode/
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Uploaded Resumes
+uploads/ 
